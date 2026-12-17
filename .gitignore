@@ -1,0 +1,31 @@
+# 비밀 키 (API 키 등)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Chroma DB (노트북/스크립트 실행하면 다시 생성됨)
+*_chroma_db/
+chroma_db/
+
+# 원본 다운로드 데이터 (0_fetch 스크립트로 다시 받을 수 있음, 18MB짜리 xml 포함)
+**/data/raw/
+
+# 로그
+*.log
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
